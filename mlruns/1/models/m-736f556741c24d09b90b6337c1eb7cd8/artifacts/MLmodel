@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Upgrad/May25/Main_capstone_project_Hospital Readmission
+  Prediction/Starter_Files/mlruns/1/models/m-736f556741c24d09b90b6337c1eb7cd8/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.0
+mlflow_version: 3.1.4
+model_id: m-736f556741c24d09b90b6337c1eb7cd8
+model_size_bytes: 686489
+model_uuid: m-736f556741c24d09b90b6337c1eb7cd8
+prompts: null
+run_id: 304f4ab60f5a4c1ca688681da99c679a
+utc_time_created: '2026-07-11 07:38:23.285298'

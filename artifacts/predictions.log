@@ -1,0 +1,8 @@
+{"timestamp_utc": "2026-07-11T10:40:56.758477+00:00", "readmission_probability": 0.418299, "readmitted_30d": 0, "threshold": 0.5, "received_feature_count": 39, "expected_feature_count": 39}
+{"timestamp_utc": "2026-07-11T10:40:56.791923+00:00", "readmission_probability": 0.333365, "readmitted_30d": 0, "threshold": 0.5, "received_feature_count": 38, "expected_feature_count": 39}
+{"timestamp_utc": "2026-07-11T10:41:16.045689+00:00", "readmission_probability": 0.418299, "readmitted_30d": 0, "threshold": 0.5, "received_feature_count": 39, "expected_feature_count": 39}
+{"timestamp_utc": "2026-07-11T10:41:16.081432+00:00", "readmission_probability": 0.333365, "readmitted_30d": 0, "threshold": 0.5, "received_feature_count": 38, "expected_feature_count": 39}
+{"timestamp_utc": "2026-07-11T11:08:21.414323+00:00", "readmission_probability": 0.418299, "readmitted_30d": 0, "threshold": 0.5, "received_feature_count": 39, "expected_feature_count": 39}
+{"timestamp_utc": "2026-07-11T11:09:46.904873+00:00", "readmission_probability": 0.418299, "readmitted_30d": 0, "threshold": 0.5, "received_feature_count": 39, "expected_feature_count": 39}
+{"timestamp_utc": "2026-07-11T11:13:38.635509+00:00", "readmission_probability": 0.418299, "readmitted_30d": 0, "threshold": 0.5, "received_feature_count": 39, "expected_feature_count": 39}
+{"timestamp_utc": "2026-07-11T11:29:54.306965+00:00", "readmission_probability": 0.418299, "readmitted_30d": 0, "threshold": 0.5, "received_feature_count": 39, "expected_feature_count": 39}

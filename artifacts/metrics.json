@@ -1,0 +1,24 @@
+{
+  "best_model": "XGBoost",
+  "selection_metric": "validation_roc_auc",
+  "selection_value": 0.6579,
+  "classification_threshold": 0.5,
+  "positive_class": "readmitted_within_30_days",
+  "mlflow_run_id": "304f4ab60f5a4c1ca688681da99c679a",
+  "validation_metrics": {
+    "roc_auc": 0.6579,
+    "pr_auc": 0.1742,
+    "f1": 0.2356,
+    "recall": 0.4751,
+    "precision": 0.1566,
+    "accuracy": 0.7235
+  },
+  "test_metrics": {
+    "roc_auc": 0.6349,
+    "pr_auc": 0.1733,
+    "f1": 0.2224,
+    "recall": 0.451,
+    "precision": 0.1476,
+    "accuracy": 0.7172
+  }
+}
